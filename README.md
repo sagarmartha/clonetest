@@ -1,0 +1,2 @@
+# clonetest
+git clone testing
